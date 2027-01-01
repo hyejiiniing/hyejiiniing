@@ -11,6 +11,6 @@
 | **Mobile** | <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"> |
 | **Collaboration** | <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"> | 
 | **Certifications** | ![ADsP](https://img.shields.io/badge/ADsP-2563EB?style=for-the-badge) ![SQLD](https://img.shields.io/badge/SQLD-0F766E?style=for-the-badge) |
-| **AI** | [![AI Fluency](https://img.shields.io/badge/AI%20Fluency-D97757?style=for-the-badge)](https://academy.claude.com/verify/b5cc157dfde1f2e0070ec9a415b1750c) |
+| **AI** | [![AI Fluency](https://img.shields.io/badge/AI%20Fluency-D97757?style=for-the-badge)](https://academy.claude.com/verify/b5cc157dfde1f2e0070ec9a415b1750c) [![AI Foundations](https://img.shields.io/badge/AI%20Foundations-6366F1?style=for-the-badge)](https://oaiacademy.credential.net/6c4f1bf7-351c-46af-94f9-fc6a1000ff20#acc.lb9CTKWZ) |
 
 ---
