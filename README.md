@@ -11,5 +11,6 @@
 | **Mobile** | <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"> |
 | **Collaboration** | <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"> | 
 | **Certifications** | ![ADsP](https://img.shields.io/badge/ADsP-2563EB?style=for-the-badge) ![SQLD](https://img.shields.io/badge/SQLD-0F766E?style=for-the-badge) |
+| **AI** | [![Claude Academy AI Fluency 수료 배지](https://img.shields.io/badge/Claude%20Academy-AI%20Fluency-D97757?style=for-the-badge)](배지_확인_URL) |
 
 ---
